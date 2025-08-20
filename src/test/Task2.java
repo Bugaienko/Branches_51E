@@ -10,4 +10,8 @@ public class Task2 {
     public static void main(String[] args) {
         System.out.println("Test");
     }
+
+    public static void check() {
+        System.out.println("Check");
+    }
 }
